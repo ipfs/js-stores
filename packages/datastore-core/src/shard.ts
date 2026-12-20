@@ -92,6 +92,14 @@ export function parseShardFun (str: string): Shard {
     throw new Error('missing param')
   }
 
+  if (parts.length !== 3) {
+    throw new Error(`invalid shard identifier: ${str}`)
+  }
+
+  if (!/^\d+$/.test(parts[2])) {
+    throw new Error(`invalid param: ${parts[2]}`)
+  }
+
   const param = parseInt(parts[2], 10)
 
   switch (name) {

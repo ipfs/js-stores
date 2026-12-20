@@ -72,7 +72,11 @@ describe('parsesShardFun', () => {
       'shard/v1/next-to-last/2',
       '/repo/flatfs/shard/v2/next-to-last/2',
       '/repo/flatfs/shard/v1/other/2',
-      '/repo/flatfs/shard/v1/next-to-last/'
+      '/repo/flatfs/shard/v1/next-to-last/',
+      '/repo/flatfs/shard/v1/next-to-last/abc',
+      '/repo/flatfs/shard/v1/prefix/-1',
+      '/repo/flatfs/shard/v1/suffix/2abc',
+      '/repo/flatfs/shard/v1/next-to-last/2/extra'
     ]
 
     errors.forEach((input) => {
